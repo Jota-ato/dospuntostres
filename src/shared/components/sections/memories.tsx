@@ -40,7 +40,7 @@ const imageVariants: Variants = {
 
 export function Memories() {
   return (
-    <section className="py-12 mb-12 min-h-screen">
+    <section className="py-12 mb-24">
       <Container>
         <h2 className="mb-8 text-xl font-semibold">
           No han sido tres años perdidos,{" "}
