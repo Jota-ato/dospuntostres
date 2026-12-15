@@ -12,8 +12,6 @@ export const metadata: Metadata = {
   description: "Una mirada a mi mente",
   openGraph: {
     images: ["/public/wir.jpg"],
-    type: "website",
-    countryName: "MX",
     title: "Min Liten Maur",
   },
 };
