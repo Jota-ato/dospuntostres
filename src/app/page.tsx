@@ -1,5 +1,5 @@
-import { Header } from "@/shared/components/page/header";
-import { Memories } from "@/shared/components/page/memories";
+import { Header } from "@/shared/components/sections/header";
+import { Memories } from "@/shared/components/sections/memories";
 
 export default function Home() {
   return (
