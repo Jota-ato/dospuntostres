@@ -56,7 +56,7 @@ export function Memories() {
               custom={orientation}
               initial="offscreen"
               whileInView="onscreen"
-              viewport={{ amount: 0.35 }}
+              viewport={{ amount: 0.85 }}
               className="relative -mb-24 flex items-center justify-center overflow-hidden pt-5"
             >
               <div
