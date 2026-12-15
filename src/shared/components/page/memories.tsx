@@ -8,7 +8,7 @@ interface Memory {
 }
 
 const memories: Memory[] = Array.from({ length: 8 }, (_, idx) => ({
-  image: `/img/memories/memory${idx + 1}.jpg`,
+  image: `/img/memories/memory${idx + 1}.webp`,
   orientation: idx % 2 === 0 ? "left" : "right",
 }));
 
@@ -39,7 +39,7 @@ const imageVariants: Variants = {
 
 export function Memories() {
   return (
-    <section className="py-12">
+    <section className="py-12 min-h-screen">
       <Container>
         <h2 className="mb-8 text-xl font-semibold">
           No han sido tres años perdidos, han sido los tres años más felices de
