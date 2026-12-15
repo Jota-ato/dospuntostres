@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: ["/public/wir.jpg"],
     title: "Min Liten Maur",
+    description: "Una mirada a mi mente",
   },
 };
 
