@@ -1,6 +1,7 @@
 "use client";
 import { motion, Variants } from "motion/react";
 import { Container } from "../layout/container";
+import { Highlighted } from "../ui/highlighted";
 
 interface Memory {
   image: string;
@@ -39,11 +40,13 @@ const imageVariants: Variants = {
 
 export function Memories() {
   return (
-    <section className="py-12 min-h-screen">
+    <section className="py-12 mb-12 min-h-screen">
       <Container>
         <h2 className="mb-8 text-xl font-semibold">
-          No han sido tres años perdidos, han sido los tres años más felices de
-          mi vida.
+          No han sido tres años perdidos,{" "}
+          <Highlighted>
+            han sido los tres años más felices de mi vida.
+          </Highlighted>
         </h2>
 
         <div className="mx-auto flex max-w-lg flex-col">

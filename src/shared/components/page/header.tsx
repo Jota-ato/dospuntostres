@@ -1,4 +1,5 @@
 import { Container } from "../layout/container";
+import { Highlighted } from "../ui/highlighted";
 
 export function Header() {
   return (
@@ -15,9 +16,7 @@ export function Header() {
           </strong>
           .
           <br />
-          <span className="bg-secondary text-background font-bold px-2">
-            A tu lado
-          </span>
+          <Highlighted>A tu lado</Highlighted>
         </p>
       </header>
     </Container>
