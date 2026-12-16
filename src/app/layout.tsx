@@ -8,7 +8,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tu-dominio.com"),
+  metadataBase: new URL("https://dospuntostres.vercel.app/"),
   title: "Min Liten Maur",
   description: "Una mirada a mi mente",
   openGraph: {
