@@ -8,12 +8,27 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tu-dominio.com"),
   title: "Min Liten Maur",
   description: "Una mirada a mi mente",
   openGraph: {
-    images: ["/public/wir.jpg"],
     title: "Min Liten Maur",
     description: "Una mirada a mi mente",
+    type: "website",
+    images: [
+      {
+        url: "/wir.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Min Liten Maur",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Min Liten Maur",
+    description: "Una mirada a mi mente",
+    images: ["/wir.jpg"],
   },
 };
 
