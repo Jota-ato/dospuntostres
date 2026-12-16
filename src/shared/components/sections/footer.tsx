@@ -30,9 +30,18 @@ interface ElapsedBreakdown {
   seconds: number;
 }
 
+const INITIAL_ELAPSED: ElapsedBreakdown = {
+  years: 0,
+  months: 0,
+  days: 0,
+  hours: 0,
+  minutes: 0,
+  seconds: 0,
+};
+
 function getElapsedBreakdown(from: Date, to: Date): ElapsedBreakdown {
   if (to <= from) {
-    return { years: 0, months: 0, days: 0, hours: 0, minutes: 0, seconds: 0 };
+    return INITIAL_ELAPSED;
   }
 
   let cursor = new Date(from);
@@ -59,9 +68,7 @@ function getElapsedBreakdown(from: Date, to: Date): ElapsedBreakdown {
 }
 
 export function Footer() {
-  const [elapsed, setElapsed] = useState<ElapsedBreakdown>(() =>
-    getElapsedBreakdown(specialDate, new Date()),
-  );
+  const [elapsed, setElapsed] = useState<ElapsedBreakdown>(INITIAL_ELAPSED);
 
   useEffect(() => {
     const syncElapsed = () => {
