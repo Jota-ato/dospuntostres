@@ -82,12 +82,20 @@ export function Footer() {
   }, []);
 
   const stats = [
-    { key: "years", label: `${elapsed.years} años` },
-    { key: "months", label: `${elapsed.months} meses` },
-    { key: "days", label: `${elapsed.days} días` },
-    { key: "hours", label: `${elapsed.hours} horas` },
-    { key: "minutes", label: `${elapsed.minutes} minutos` },
-    { key: "seconds", label: `${elapsed.seconds} segundos` },
+    { key: "years", value: elapsed.years, label: `${elapsed.years} años` },
+    { key: "months", value: elapsed.months, label: `${elapsed.months} meses` },
+    { key: "days", value: elapsed.days, label: `${elapsed.days} días` },
+    { key: "hours", value: elapsed.hours, label: `${elapsed.hours} horas` },
+    {
+      key: "minutes",
+      value: elapsed.minutes,
+      label: `${elapsed.minutes} minutos`,
+    },
+    {
+      key: "seconds",
+      value: elapsed.seconds,
+      label: `${elapsed.seconds} segundos`,
+    },
   ];
 
   return (
@@ -98,15 +106,17 @@ export function Footer() {
           <Highlighted>Cada segundo a tu lado es un regalo</Highlighted>
         </h2>
 
-        <div className="mt-4 px-4 flex flex-wrap gap-4">
-          {stats.map((stat) => (
-            <Card
-              key={stat.key}
-              className="flex flex-col gap-2 flex-1 min-w-36"
-            >
-              <h3>{stat.label}</h3>
-            </Card>
-          ))}
+        <div className="mt-4 flex flex-wrap gap-4">
+          {stats
+            .filter((stat) => stat.value > 0)
+            .map((stat) => (
+              <Card
+                key={stat.key}
+                className="flex flex-col gap-2 flex-1 min-w-36"
+              >
+                <h3>{stat.label}</h3>
+              </Card>
+            ))}
         </div>
       </Container>
     </footer>
