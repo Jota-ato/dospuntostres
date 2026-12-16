@@ -18,8 +18,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/wir.jpg",
-        width: 1200,
-        height: 630,
+        width: 800,
+        height: 800,
         alt: "Min Liten Maur",
       },
     ],
