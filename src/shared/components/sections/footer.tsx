@@ -103,7 +103,7 @@ export function Footer() {
       <Container>
         <h2 className="text-xl">
           Voy a repetir lo mismo del año pasado, pero no puedo evitarlo.
-          <Highlighted>Cada segundo a tu lado es un regalo</Highlighted>
+          <Highlighted>Cada segundo a tu lado es un regalo 𖹭</Highlighted>
         </h2>
 
         <div className="mt-4 flex flex-wrap gap-4">
